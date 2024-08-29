@@ -1,8 +1,5 @@
 # Welcome to the Starred wiki!
 
----
-icon: link
----
 
 ## Resource Links
 
